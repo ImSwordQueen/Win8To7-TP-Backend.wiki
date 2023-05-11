@@ -9,9 +9,9 @@ Welcome to the Wiki for the Win8to7 Transformation Pack Backend! This Wiki will 
 7. Setup Mode Phases
 8. Designing Setup Mode Phases screens
 9. Designing the Transformation Pack
-10. Finishing off the Branding
-11. Adding or removing patches and file changes to your Transformation Pack
-12. Adding or removing software installs to your Transformation Pack
-13. Building and assembling all the pieces of your Transformation Pack
-14. Finishing and testing your Transformation Pack
+A. Finishing off the Branding
+B. Adding or removing patches and file changes to your Transformation Pack
+C. Adding or removing software installs to your Transformation Pack
+D. Building and assembling all the pieces of your Transformation Pack
+E. Finishing and testing your Transformation Pack
 
